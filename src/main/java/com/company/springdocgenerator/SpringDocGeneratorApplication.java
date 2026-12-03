@@ -1,0 +1,1 @@
+package com.company.springdocgenerator; public class SpringDocGeneratorApplication {}

@@ -1,0 +1,1 @@
+package com.company.springdocgenerator.openapi; public class JsonGenerator {}

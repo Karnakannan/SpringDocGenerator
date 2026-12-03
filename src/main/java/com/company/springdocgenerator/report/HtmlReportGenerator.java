@@ -1,0 +1,1 @@
+package com.company.springdocgenerator.report; public class HtmlReportGenerator {}
